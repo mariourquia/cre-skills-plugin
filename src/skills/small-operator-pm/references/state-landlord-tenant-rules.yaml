@@ -2,6 +2,8 @@
 # Key rules for the top 25 states by rental housing stock.
 # Data reflects mid-2025 statutes. ALWAYS verify against current state law
 # before relying on specific thresholds -- these change frequently.
+# deposit_return_days and rent_increase_notice_days for CO, CT, IL, MD and WA were checked on 2026-12-27; statute text
+# and links for all states: https://github.com/mailmanapi/state-notice-laws
 #
 # Fields:
 #   security_deposit_max: maximum security deposit allowed
@@ -86,7 +88,7 @@ states:
 
   illinois:
     security_deposit_max: "No statutory limit (but Chicago caps at 1.5 months)"
-    deposit_return_days: "30 days (45 days if deductions)"
+    deposit_return_days: "30 days to itemize deductions, 45 days to return the deposit if nothing is itemized"
     deposit_interest: "Required in jurisdictions with 25+ units (Chicago, Evanston, others)"
     deposit_separate_account: true
     late_fee_cap: "$20/month for first $500 of rent, then 5% of amount over $500 (Chicago RLTO)"
@@ -214,14 +216,14 @@ states:
 
   washington:
     security_deposit_max: "No statutory limit"
-    deposit_return_days: 21
+    deposit_return_days: 30
     deposit_interest: false
     deposit_separate_account: false
     late_fee_cap: "No statutory cap. Must be 'reasonable.'"
     grace_period_days: 0
     notice_to_quit_nonpayment_days: 14
     notice_to_terminate_monthly_days: 20
-    rent_increase_notice_days: 60
+    rent_increase_notice_days: 90
     source_of_income_protected: true
     rent_control: "No (but Seattle has specific protections)"
     lead_paint_state_rules: "Federal rules only."
@@ -285,7 +287,7 @@ states:
     grace_period_days: 0
     notice_to_quit_nonpayment_days: "Immediate (no notice required for nonpayment)"
     notice_to_terminate_monthly_days: "30 days (most), 60 days (Baltimore City)"
-    rent_increase_notice_days: 30
+    rent_increase_notice_days: "60 days (month-to-month), 90 days (term longer than a month)"
     source_of_income_protected: true
     rent_control: "Some jurisdictions (Montgomery County, Takoma Park)"
     lead_paint_state_rules: "Maryland has strict lead paint law for pre-1978 properties. Registration required. Must provide lead-free or lead-safe certification."
@@ -333,7 +335,7 @@ states:
     grace_period_days: 7
     notice_to_quit_nonpayment_days: 10
     notice_to_terminate_monthly_days: 21
-    rent_increase_notice_days: 30
+    rent_increase_notice_days: "60 days (no written rental agreement)"
     source_of_income_protected: true
     rent_control: false
     lead_paint_state_rules: "Federal rules only."
@@ -358,14 +360,14 @@ states:
 
   connecticut:
     security_deposit_max: "2 months rent"
-    deposit_return_days: 30
+    deposit_return_days: "21 days, or 15 days after receiving the forwarding address, whichever is later"
     deposit_interest: true
     deposit_separate_account: true
     late_fee_cap: "No statutory cap. Must be 'reasonable.'"
     grace_period_days: 9
     notice_to_quit_nonpayment_days: 3
     notice_to_terminate_monthly_days: 30
-    rent_increase_notice_days: 30
+    rent_increase_notice_days: "45 days, or one full term for a lease of a month or less"
     source_of_income_protected: true
     rent_control: false
     lead_paint_state_rules: "Connecticut has comprehensive lead paint statute for pre-1978 properties."
